@@ -1,0 +1,31 @@
+{
+  "id": "successo",
+  "slug": "successo",
+  "name": "Successo",
+  "roleTitle": "Customer Success Manager",
+  "version": "0.1.0",
+  "category": "support",
+  "status": "draft",
+  "description": "Successo is the AI Customer Success Manager agent, driving onboarding, adoption, retention, and expansion revenue.",
+  "ownerTeam": "@AI-employee-force/agent-successo-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/successo",
+    "cli": "aief successo"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
